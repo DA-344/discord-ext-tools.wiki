@@ -7,5 +7,5 @@ Additions
 
 Manuals
 -------
-- [API Reference](/API-Reference)
-- [Guide](/Guide)
+- [API Reference](/DA-344/discord-ext-tools/wiki/API-Reference)
+- [Guide](/DA-344/discord-ext-tools/wiki/Guide)
