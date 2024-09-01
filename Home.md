@@ -7,5 +7,5 @@ Additions
 
 Manuals
 -------
-- [API Reference](/reference)
-- [Guide](/guide)
+- [API Reference](/API-Reference)
+- [Guide](/Guide)
